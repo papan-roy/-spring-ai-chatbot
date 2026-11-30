@@ -82,3 +82,6 @@ Nothing in the Java code changes. Use a model that supports tool calling (llama3
   For a real app, use `spring-ai-starter-model-session-jdbc` with a database.
 - Never put your API key in code or commit it to Git.
 - Run the tests with `mvn test`.
+
+- <img width="1026" height="875" alt="image" src="https://github.com/user-attachments/assets/14244f6e-96a6-4e43-851f-3a322c0227ee" />
+
